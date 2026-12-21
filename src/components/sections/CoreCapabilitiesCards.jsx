@@ -51,7 +51,7 @@ export function CoreCapabilitiesCards({
                   onClick={() => toggleCard(i)}
                 >
                   {/* STATIC HEADING: Always visible at top with clean white background and black text */}
-                  <div className="h-[105px] sm:h-[110px] p-5 sm:p-6 bg-white flex flex-col justify-center border-b border-[rgba(16,29,43,0.06)] shrink-0 z-10">
+                  <div className="min-h-[82px] sm:h-[110px] p-4 sm:p-6 bg-white flex flex-col justify-center border-b border-[rgba(16,29,43,0.06)] shrink-0 z-10">
                     <div className="flex items-center justify-between mb-1.5">
                       <span className="text-[11px] uppercase tracking-widest text-[#4F789E] font-semibold">
                         {col.eyebrow}
@@ -81,7 +81,7 @@ export function CoreCapabilitiesCards({
                   </div>
 
                   {/* DOWN OF HEADING: Square type image with hover on desktop & tap on mobile */}
-                  <div className="relative w-full aspect-square overflow-hidden">
+                  <div className="relative w-full aspect-[4/3] sm:aspect-square overflow-hidden">
                     {/* Default Image: Square 1:1 ratio */}
                     <img
                       src={col.image}

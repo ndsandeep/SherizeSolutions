@@ -337,7 +337,7 @@ export function AboutStory() {
               className="w-full max-w-[560px] rounded-[1.75rem] overflow-hidden border border-[rgba(16,29,43,0.12)] bg-[#101D2B] shadow-[0_26px_60px_-20px_rgba(16,29,43,0.32)]"
             >
               {/* Fixed-Aspect Image Container */}
-              <div className="relative w-full aspect-[3/2] overflow-hidden bg-[#0D1B28]">
+              <div className="relative w-full aspect-[16/10] sm:aspect-[3/2] overflow-hidden bg-[#0D1B28]">
                 <AnimatePresence initial={false}>
                   <motion.div
                     key={activeFeature.id}
@@ -389,7 +389,7 @@ export function AboutStory() {
               </div>
 
               {/* Dark Navy Content Panel */}
-              <div className="relative bg-[#101D2B] px-6 py-6 sm:px-8 sm:py-7 min-h-[188px] sm:min-h-[196px] flex flex-col justify-between">
+              <div className="relative bg-[#101D2B] px-4 py-4 sm:px-8 sm:py-7 min-h-[132px] sm:min-h-[196px] flex flex-col justify-between">
                 <AnimatePresence mode="wait">
                   <motion.div
                     key={`content-${activeFeature.id}`}

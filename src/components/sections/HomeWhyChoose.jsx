@@ -224,7 +224,7 @@ function MagicBentoExpandableCard({
           onClick={() => onToggle(index)}
           aria-expanded={isExpanded}
           aria-label={`${item.title}, ${isExpanded ? "collapse" : "expand"} details`}
-          className="relative z-10 flex h-full w-full min-h-[152px] sm:min-h-[168px] flex-col justify-between gap-6 p-6 sm:p-7 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#D6A35B] rounded-[inherit]"
+          className="relative z-10 flex h-full w-full min-h-[116px] sm:min-h-[168px] flex-col justify-between gap-3 sm:gap-6 p-4 sm:p-7 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#D6A35B] rounded-[inherit]"
         >
           {/* Top Row: Icon + Card Number + Expand/Collapse Indicator */}
           <motion.div layout="position" className="flex w-full items-center justify-between gap-3">

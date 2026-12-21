@@ -118,37 +118,37 @@ ${message}
           scene="contact"
         />
 
-        <section className="relative py-16 bg-[#FAF9F6]">
-          <div className="w-full max-w-[1280px] mx-auto px-6 grid lg:grid-cols-12 gap-8">
+        <section className="relative py-12 sm:py-16 bg-[#FAF9F6] overflow-x-clip">
+          <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-6 sm:gap-8">
             {/* Contact cards */}
-            <div className="lg:col-span-5 space-y-4">
+            <div className="lg:col-span-5 min-w-0 space-y-3 sm:space-y-4">
               {contacts.map((c, i) => (
                 <DepthReveal key={c.label} delay={i * 0.08} y={40} rotate={6}>
-                  <Tilt3D max={7} className="rounded-2xl">
+                  <Tilt3D max={7} className="rounded-2xl w-full min-w-0">
                     <a
                       href={c.href}
                       target={c.href?.startsWith("http") ? "_blank" : undefined}
                       rel="noreferrer"
-                      className="group block rounded-2xl p-6 bg-white border border-[rgba(16,29,43,0.1)] shadow-soft transition-all duration-300 hover:border-primary/50 hover:shadow-xl hover:-translate-y-1"
+                      className="group block w-full min-w-0 rounded-2xl p-4 sm:p-6 bg-white border border-[rgba(16,29,43,0.1)] shadow-soft transition-all duration-300 hover:border-primary/50 hover:shadow-xl hover:-translate-y-1"
                     >
-                      <div className="flex items-center gap-4">
-                        <span className="grid h-12 w-12 place-items-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
-                          <c.icon className="h-5 w-5" />
+                      <div className="flex items-center gap-3 sm:gap-4 min-w-0">
+                        <span className="grid h-10 w-10 sm:h-12 sm:w-12 shrink-0 place-items-center rounded-xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
+                          <c.icon className="h-4 w-4 sm:h-5 sm:w-5" />
                         </span>
-                        <div className="min-w-0">
+                        <div className="min-w-0 flex-1">
                           <div className="text-xs uppercase tracking-wider text-[#4F789E]">
                             {c.label}
                           </div>
-                          <div className="mt-1 font-semibold text-black truncate">{c.value}</div>
+                          <div className="mt-1 text-sm sm:text-base font-semibold text-black break-words sm:truncate">{c.value}</div>
                         </div>
-                        <ArrowRight className="h-4 w-4 ml-auto text-[#4F789E] group-hover:text-primary group-hover:translate-x-1 transition-all" />
+                        <ArrowRight className="h-4 w-4 shrink-0 ml-auto text-[#4F789E] group-hover:text-primary group-hover:translate-x-1 transition-all" />
                       </div>
                     </a>
                   </Tilt3D>
                 </DepthReveal>
               ))}
 
-              <div className="relative rounded-2xl p-6 overflow-hidden bg-white border border-[rgba(16,29,43,0.1)] shadow-sm">
+              <div className="relative rounded-2xl p-4 sm:p-6 overflow-hidden bg-white border border-[rgba(16,29,43,0.1)] shadow-sm">
                 <div
                   aria-hidden
                   className="absolute -top-16 -right-16 h-48 w-48 rounded-full bg-primary/10 blur-3xl"
@@ -172,7 +172,7 @@ ${message}
             <form
               id="form"
               onSubmit={onSubmit}
-              className="lg:col-span-7 relative rounded-[2rem] p-8 sm:p-10 overflow-hidden bg-white border border-[rgba(16,29,43,0.1)] shadow-soft"
+              className="lg:col-span-7 min-w-0 w-full relative rounded-2xl sm:rounded-[2rem] p-5 sm:p-8 lg:p-10 overflow-hidden bg-white border border-[rgba(16,29,43,0.1)] shadow-soft"
             >
               <span className="relative inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-primary font-semibold">
                 <span className="h-px w-8 bg-primary" /> Send a message
@@ -204,7 +204,7 @@ ${message}
               <button
                 type="submit"
                 disabled={sending}
-                className="relative mt-6 inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-medium btn-glow shine disabled:opacity-70"
+                className="relative mt-6 w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3 text-sm font-medium btn-glow shine disabled:opacity-70"
               >
                 {sending ? "Sending…" : "Send Message"} <Send className="h-4 w-4" />
               </button>
@@ -213,9 +213,9 @@ ${message}
         </section>
 
         {/* Map Embed Box */}
-        <section className="relative pb-0 sm:py-4 sm:pb-16 bg-[#FAF9F6]">
-          <div className="w-full max-w-[1280px] mx-auto sm:px-6">
-            <div className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden shadow-xl border border-[rgba(16,29,43,0.1)] w-full h-[350px] sm:h-[400px]">
+        <section className="relative pb-6 sm:py-4 sm:pb-16 bg-[#FAF9F6] overflow-x-clip">
+          <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6">
+            <div className="relative rounded-2xl sm:rounded-[2rem] overflow-hidden shadow-xl border border-[rgba(16,29,43,0.1)] w-full h-[260px] sm:h-[360px] lg:h-[400px]">
               <iframe
                 title="Google Maps Location"
                 src={`https://maps.google.com/maps?q=${encodeURIComponent(contact.address || "Hyderabad, Telangana")}&t=&z=13&ie=UTF8&iwloc=&output=embed`}

@@ -224,7 +224,7 @@ export function PortfolioServicesCoverflow() {
           onPointerUp={handlePointerUp}
           onPointerCancel={handlePointerCancel}
           style={{ perspective: "1400px", touchAction: "pan-y" }}
-          className="relative w-full h-[400px] sm:h-[435px] lg:h-[470px] flex items-center justify-center overflow-hidden select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#167D8D] rounded-3xl"
+          className="relative w-full h-[330px] sm:h-[435px] lg:h-[470px] flex items-center justify-center overflow-hidden select-none focus:outline-none focus-visible:ring-2 focus-visible:ring-[#167D8D] rounded-3xl"
         >
           {SERVICES_PILLARS.map((svc, idx) => {
             const offset = getCyclicOffset(idx, activeIndex, total);
@@ -271,7 +271,7 @@ export function PortfolioServicesCoverflow() {
                   zIndex,
                   backfaceVisibility: "hidden",
                 }}
-                className={`group absolute w-[238px] sm:w-[305px] lg:w-[344px] h-[355px] sm:h-[395px] lg:h-[430px] rounded-3xl overflow-hidden bg-[#101D2B] text-white border transition-[border-color,box-shadow] duration-400 ${
+                className={`group absolute w-[228px] sm:w-[305px] lg:w-[344px] h-[300px] sm:h-[395px] lg:h-[430px] rounded-3xl overflow-hidden bg-[#101D2B] text-white border transition-[border-color,box-shadow] duration-400 ${
                   isCenter
                     ? `border-[#D6A35B]/75 shadow-[0_32px_68px_-22px_rgba(16,29,43,0.68)] ${
                         canHover
