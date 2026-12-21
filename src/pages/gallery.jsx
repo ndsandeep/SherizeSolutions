@@ -8,7 +8,6 @@ import { GalleryWelcomeKits } from "@/components/sections/GalleryWelcomeKits";
 import { GalleryLeadership } from "@/components/sections/GalleryLeadership";
 import { GalleryTalentedTeam } from "@/components/sections/GalleryTalentedTeam";
 import { GalleryTeamOutings } from "@/components/sections/GalleryTeamOutings";
-import { GalleryDynamicSection } from "@/components/sections/GalleryDynamicSection";
 import { BackButton } from "@/components/layout/BackButton";
 import { dataService } from "@/admin_services/dataService";
 import { Instagram } from "lucide-react";
@@ -47,8 +46,6 @@ export default function GalleryPage() {
       <GalleryTalentedTeam id="talented-team" />
 
       <GalleryTeamOutings id="team-outings" />
-
-      <GalleryDynamicSection id="latest-gallery" />
 
       <CTASection
         eyebrow="Follow the journey"
