@@ -114,7 +114,7 @@
 
 @layer base {
   * { border-color: var(--color-border); }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
@@ -327,6 +327,7 @@
 .nb-mobile {
   position: fixed; top: var(--nav-h); left: 0; right: 0; bottom: 0; z-index: 999; overflow-y: auto;
   background: #101D2B; padding: 16px 20px 40px;
+  touch-action: pan-y; -webkit-overflow-scrolling: touch;
   opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .2s, transform .2s, visibility .2s;
 }
 .nb-mobile[data-open="true"] { opacity: 1; visibility: visible; transform: none; }
@@ -339,7 +340,13 @@
   .nb-links, .nb-join { display: none !important; }
   .nb-burger { display: inline-flex; }
 }
+@media (max-width: 420px) {
+  .nb-inner { padding: 0 16px; gap: 12px; }
+  .nb-logo { width: 140px; height: 36px; }
+}
 @media (min-width: 1024px) and (max-width: 1180px) {
+  .nb-inner { padding: 0 16px; gap: 12px; }
+  .nb-logo { width: 144px; height: 36px; }
   .nb-panel-inner { gap: 24px; }
   .nb-link { padding: 0 10px; font-size: 13.5px; }
 }

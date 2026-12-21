@@ -5,13 +5,13 @@ import { hasFinePointer, prefersReducedMotion } from "@/lib/motion";
 import { WEBSITE_PROJECTS } from "../data/portfolioData";
 import { dataService } from "@/admin_services/dataService";
 
-import codewizenImg from "@/assets/images/portfolio/websites/codewizen.png";
-import alankritaImg from "@/assets/images/portfolio/websites/alankrita.png";
-import hiringmamaImg from "@/assets/images/portfolio/websites/hiringmama.png";
-import legendaryImg from "@/assets/images/portfolio/websites/legendary-business-awards.png";
-import sinduImg from "@/assets/images/portfolio/websites/sindu-advertisers.png";
-import prAgenciesImg from "@/assets/images/portfolio/websites/pr-agencies.png";
-import marutiImg from "@/assets/images/portfolio/websites/maruti-jewellery.png";
+import codewizenImg from "@/assets/images/portfolio/websites/codewizen.jpg";
+import alankritaImg from "@/assets/images/portfolio/websites/alankrita.jpg";
+import hiringmamaImg from "@/assets/images/portfolio/websites/hiringmama.jpg";
+import legendaryImg from "@/assets/images/portfolio/websites/legendary-business-awards.jpg";
+import sinduImg from "@/assets/images/portfolio/websites/sindu-advertisers.jpg";
+import prAgenciesImg from "@/assets/images/portfolio/websites/pr-agencies.jpg";
+import marutiImg from "@/assets/images/portfolio/websites/maruti-jewellery.jpg";
 
 const EASE_EDITORIAL = [0.22, 1, 0.36, 1];
 

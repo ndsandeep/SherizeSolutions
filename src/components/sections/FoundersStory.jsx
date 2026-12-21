@@ -3,10 +3,10 @@ import { motion, useInView, useScroll, useTransform } from "framer-motion";
 import { prefersReducedMotion, hasFinePointer } from "@/lib/motion";
 import vijayaFounderImg from "@/assets/images/about/founders/1000188972.jpg";
 import madhuriCofounderImg from "@/assets/images/about/founders/1000194335.jpg";
-import chapter04HardestPartImg from "@/assets/images/about-story/chapter-04-hardest-part.png";
-import chapter05BuildingRightImg from "@/assets/images/about-story/chapter-05-building-it-right.png";
-import chapter06WomenStayImg from "@/assets/images/about-story/chapter-06-women-who-chose-to-stay.png";
-import chapter07WhyWeDoThisImg from "@/assets/images/about-story/chapter-07-why-we-do-this.png";
+import chapter04HardestPartImg from "@/assets/images/about-story/chapter-04-hardest-part.jpg";
+import chapter05BuildingRightImg from "@/assets/images/about-story/chapter-05-building-it-right.jpg";
+import chapter06WomenStayImg from "@/assets/images/about-story/chapter-06-women-who-chose-to-stay.jpg";
+import chapter07WhyWeDoThisImg from "@/assets/images/about-story/chapter-07-why-we-do-this.jpg";
 
 const EASE_EDITORIAL = [0.22, 1, 0.36, 1];
 

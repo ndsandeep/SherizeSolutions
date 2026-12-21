@@ -381,6 +381,8 @@ export function GalleryTeamOutings({ id = "team-outings" }) {
               <img
                 src={teamLunchPhoto}
                 alt="Sherize team sharing a joyful team lunch around a long wooden restaurant table"
+                loading="lazy"
+                decoding="async"
                 className="max-h-[78vh] max-w-[88vw] w-auto h-auto object-contain rounded-xl border border-[#D6A35B]/45 shadow-2xl"
               />
               <div className="mt-3.5 text-center">

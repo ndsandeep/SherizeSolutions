@@ -107,6 +107,8 @@ export function Empowerment() {
                 <img
                   src={empowerment}
                   alt="Empowerment at Sherize"
+                  loading="lazy"
+                  decoding="async"
                   className="mf-img w-full h-full object-cover"
                 />
 

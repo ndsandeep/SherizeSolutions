@@ -5,13 +5,13 @@ import { ArrowRight } from "lucide-react";
 import { hasFinePointer, prefersReducedMotion } from "@/lib/motion";
 import { COMPANY_PROFILE } from "../data/portfolioData";
 
-import hiringmamaImg from "@/assets/images/portfolio/websites/hiringmama.png";
-import legendaryImg from "@/assets/images/portfolio/websites/legendary-business-awards.png";
-import prAgenciesImg from "@/assets/images/portfolio/websites/pr-agencies.png";
-import sinduImg from "@/assets/images/portfolio/websites/sindu-advertisers.png";
-import marutiImg from "@/assets/images/portfolio/websites/maruti-jewellery.png";
-import alankritaImg from "@/assets/images/portfolio/websites/alankrita.png";
-import codewizenImg from "@/assets/images/portfolio/websites/codewizen.png";
+import hiringmamaImg from "@/assets/images/portfolio/websites/hiringmama.jpg";
+import legendaryImg from "@/assets/images/portfolio/websites/legendary-business-awards.jpg";
+import prAgenciesImg from "@/assets/images/portfolio/websites/pr-agencies.jpg";
+import sinduImg from "@/assets/images/portfolio/websites/sindu-advertisers.jpg";
+import marutiImg from "@/assets/images/portfolio/websites/maruti-jewellery.jpg";
+import alankritaImg from "@/assets/images/portfolio/websites/alankrita.jpg";
+import codewizenImg from "@/assets/images/portfolio/websites/codewizen.jpg";
 
 const EASE_EDITORIAL = [0.22, 1, 0.36, 1];
 

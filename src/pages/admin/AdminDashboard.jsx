@@ -463,7 +463,7 @@ export default function AdminDashboard() {
       <div className="flex-1 flex flex-col lg:flex-row max-w-[1600px] w-full mx-auto">
 
         {/* Sidebar */}
-        <aside className="w-full lg:w-64 shrink-0 p-6 border-r border-gray-200 bg-white lg:bg-transparent lg:border-r-0 lg:pr-0">
+        <aside className="w-full lg:w-64 shrink-0 p-4 sm:p-6 border-b lg:border-b-0 border-gray-200 bg-white lg:bg-transparent lg:pr-0">
           <nav className="flex flex-row lg:flex-col gap-2 overflow-x-auto pb-4 lg:pb-0">
             <TabButton active={activeTab === 'stats'} onClick={() => setActiveTab('stats')} icon={BarChart3} label="Statistics" />
             <TabButton active={activeTab === 'roles'} onClick={() => setActiveTab('roles')} icon={Users} label="Open Roles" />

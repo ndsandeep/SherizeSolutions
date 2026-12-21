@@ -374,6 +374,8 @@ export function AboutStory() {
                     <img
                       src={activeFeature.image}
                       alt={activeFeature.alt}
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover object-center"
                     />
                   </motion.div>

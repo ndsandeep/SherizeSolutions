@@ -31,7 +31,7 @@ export function HeroBackground() {
           transition={{ duration: 1.8, ease: "easeInOut" }}
           className="absolute inset-0 w-full h-full"
         >
-          <img src={BACKGROUNDS[index]} alt="Cinematic Background" className="w-full h-full object-cover grayscale" />
+          <img src={BACKGROUNDS[index]} alt="Cinematic Background" loading="eager" decoding="async" fetchPriority="high" className="w-full h-full object-cover grayscale" />
         </motion.div>
       </AnimatePresence>
 

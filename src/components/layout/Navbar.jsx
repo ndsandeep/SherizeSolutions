@@ -80,7 +80,7 @@ export function Navbar() {
       <header className={`nb ${scrolled || open ? "nb-scrolled" : ""}`}>
         <div className="nb-inner">
           <Link to="/" className="nb-logo" aria-label="Sherize Solutions home">
-            <img src={logo} alt="Sherize" />
+            <img src={logo} alt="Sherize" decoding="async" fetchPriority="high" />
           </Link>
 
           <ul className="nb-links">
@@ -253,7 +253,7 @@ export function Navbar() {
             href="https://play.google.com/store/apps/details?id=in.sherize.app"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex justify-center items-center gap-2 rounded-full px-5 py-3 text-sm font-medium btn-ghost-glass"
+            className="inline-flex justify-center items-center gap-2 rounded-full px-5 py-3 text-sm font-medium btn-ghost-glass !text-white !border-white/25"
             onClick={() => setOpen(false)}
           >
             <FaGooglePlay size={16} />

@@ -366,6 +366,9 @@ export function AboutHero() {
           <img
             src={aboutHeroImg}
             alt="About Sherize"
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
             className="w-full h-full object-cover opacity-60 scale-105"
           />
           <div className="absolute inset-0 bg-[#0D1B28]/74" />
@@ -377,6 +380,9 @@ export function AboutHero() {
           <img
             src={aboutHeroImg}
             alt="About Sherize"
+            loading="eager"
+            decoding="async"
+            fetchPriority="high"
             className="w-full h-full object-cover opacity-60 scale-105"
           />
           <div className="absolute inset-0 bg-[#0D1B28]/74" />

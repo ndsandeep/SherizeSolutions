@@ -1,7 +1,9 @@
+import { lazy, Suspense } from "react";
 import { CinematicHero } from "@/components/sections/Hero/CinematicHero";
-import CinematicCorridor from "@/components/three/CinematicCorridor";
 import "@/components/three/CinematicCorridor.css";
 import { WaveDivider } from "@/components/shared/WaveDivider";
+
+const CinematicCorridor = lazy(() => import("@/components/three/CinematicCorridor"));
 import { HomeEmpowerment } from "@/components/sections/HomeEmpowerment";
 import { WhoWeAre } from "@/components/sections/WhoWeAre";
 import { HomeWhyChoose } from "@/components/sections/HomeWhyChoose";
@@ -18,9 +20,11 @@ function SectionDivider() {
 export default function Index() {
   return (
     <>
-      <CinematicCorridor>
-        <CinematicHero />
-      </CinematicCorridor>
+      <Suspense fallback={<div className="corridor-motion-fallback"><CinematicHero /></div>}>
+        <CinematicCorridor>
+          <CinematicHero />
+        </CinematicCorridor>
+      </Suspense>
       <PageShell>
         <ServiceMarquee />
         <SectionDivider />

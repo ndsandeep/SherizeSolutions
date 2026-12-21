@@ -46,10 +46,10 @@ export function Footer() {
       <div className="footer-sweep" aria-hidden="true" />
 
       {/* Massive Background Typography */}
-      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none select-none overflow-hidden opacity-[0.03] -translate-y-24">
-        <h1 className="text-[25vw] font-display font-bold text-white whitespace-nowrap leading-none tracking-tighter">
+      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none select-none overflow-hidden opacity-[0.03] -translate-y-24" aria-hidden="true">
+        <span className="text-[25vw] font-display font-bold text-white whitespace-nowrap leading-none tracking-tighter">
           SHERIZE
-        </h1>
+        </span>
       </div>
 
       <div className="w-full max-w-[1280px] mx-auto px-6 relative z-10">
@@ -59,7 +59,7 @@ export function Footer() {
             <Reveal>
               <div className="flex items-center gap-4 mb-8">
                 <div className="h-14 w-14 rounded-[1rem] bg-white border border-white/10 p-2 flex items-center justify-center shadow-lg">
-                  <img src={logo} alt="Sherize" className="w-full h-full object-contain" />
+                  <img src={logo} alt="Sherize" loading="lazy" decoding="async" className="w-full h-full object-contain" />
                 </div>
                 <div>
                   <div className="text-2xl font-display font-semibold text-white tracking-tight">
@@ -110,7 +110,7 @@ export function Footer() {
           </div>
 
           {/* Links Grid (Right Side, 7 cols) */}
-          <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-12 lg:-ml-8">
+          <div className="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-12 lg:-ml-8">
             <Reveal delay={100}>
               <div className="flex flex-col">
                 <h4 className="text-white font-semibold tracking-wide uppercase text-sm mb-6">
@@ -202,7 +202,7 @@ export function Footer() {
               </div>
             </Reveal>
 
-            <Reveal delay={300}>
+            <Reveal delay={300} className="col-span-2 sm:col-span-1">
               <div className="flex flex-col">
                 <h4 className="text-white font-semibold tracking-wide uppercase text-sm mb-6">
                   Contact
@@ -315,12 +315,13 @@ function FooterCol({ title, links }) {
   );
 }
 
-function SocialLink({ href, icon }) {
+function SocialLink({ href, icon, label }) {
   return (
     <a
       href={href}
       target="_blank"
       rel="noopener noreferrer"
+      aria-label={label}
       className="flex items-center justify-center h-10 w-10 rounded-full bg-white/5 border border-white/10 text-white/70 hover:bg-primary hover:border-primary hover:text-white hover:scale-110 hover:shadow-[0_0_15px_rgba(255,106,85,0.5)] transition-all duration-300"
     >
       {icon}
